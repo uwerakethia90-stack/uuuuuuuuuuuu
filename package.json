@@ -1,0 +1,14 @@
+{
+  "name": "lumora-fullstack",
+  "version": "1.0.0",
+  "description": "Lumora Wellness Platform - Fullstack",
+  "main": "index.js",
+  "scripts": {
+    "dev:frontend": "cd mindful-haven && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
